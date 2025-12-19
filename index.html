@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <!-- CSS FILE -->
+    <link rel="stylesheet" href="styles/style.css"> 
+                    <!-- TAILWIND -->
+    <script src="https://cdn.tailwindcss.com"></script>
+                    <!-- daisyUI -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+                    <!-- TAILWIND JS CODE -->
+    <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+            backgroundImage: {
+        'cat-banner': "url('/c1-assets/cat-big.png')",
+      },
+          }
+        }
+      }
+    }
+  </script>
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/ae2231ae5f.js" crossorigin="anonymous"></script>
+    
+<!-- icon  -->
+ <link rel="icon" href="https://img.icons8.com/pin/100/cat-footprint.png">
+    
+<title>Browse 4Pets</title>
+</head>
+<body>
+    <header>
+    <div class="justify-between kk md:flex lg:flex md:items-center md:justify-between bg lg:px-36 md:p-7">
+        <div class="items-center gap-1 md:flex lg:flex">
+            <img src="c1-assets/logo-header.png" alt="">
+            <h1 class="text-2xl font-normal sora dark-2">Browse<span class="text-[#FFDC26]">4</span>Pets</h1>
+        </div>
+         <div class="flex space-x-8 text-xl font-normal dark-2 sora">
+            <h6>Find a pet</h6>
+            <h6>Breeds</h6>
+            <h6>Contact us</h6>
+        </div>
+        <div class="items-center gap-5 md:flex lg:flex">
+            <h6><i class="text-2xl fa-regular fa-bell" style="color: #000000; "></i></h6>
+            <h6><i class="text-2xl fa-solid fa-magnifying-glass" style="color: #000000;"></i></h6>
+            <button class="btn btn-outline border-[#FFDC26] text-[#111111] text-xl font-normal">Login</button>
+            <button class="button hover:bg-purple-300 active:bg-orange-300">Register</button>
+        </div> 
+    </div >
+    <nav class=" flex items-center justify-between pt-4 pb-2.5 px-4 bg border-b-[0.5px] border-black md:hidden lg:hidden">
+        <div> <img src="c1-assets/logo-header.png"  alt=""></div>
+        <div><i class="text-2xl fa-sharp fa-solid fa-bars" style="color: #000000;"></i></div>
+    </nav>
+
+                 <!-- banner section -->
+ <div class=" banner kk">
+  <div class="  p-6 h-[700px]  lg:mt-24 lg:h-[700px] ">
+    <h1 class="kk lg:dark-2 adlam  lg:text-6xl lg:font-normal  lg:leading-[70px] animate-pulse">Pamper Your Pet, <br> Because They Deserve the <br> Best</h1>
+    <h1 class="mb-4 text-5xl font-normal dark-2 adlam lg:hidden animate-pulse">Pamper Your Pet,  Because They Deserve the  Best</h1>
+    <p class="sora  w-11/12  font-normal text-xl dark-2 opacity-70 lg:w-[500px] mb-6">Discover a world of treats, toys, and essentials handpicked for your furry friends. Shop now and make tails wag with joy!</p>
+    <button class="button hover:bg-purple-300 active:bg-orange-300">Find a pet</button>
+
+  </div>
+ </div>
+            <!-- banner for mobile -->
+ <div class="flex flex-col gap-0 p-6 lg:hidden ">
+  <div class="">
+    
+    <h1 class="mb-4 text-5xl font-normal dark-2 adlam lg:hidden animate-pulse">Pamper Your Pet,  Because They Deserve the  Best</h1>
+    <p class="sora  w-11/12  font-normal text-xl dark-2 opacity-70 lg:w-[500px] mb-6">Discover a world of treats, toys, and essentials handpicked for your furry friends. Shop now and make tails wag with joy!</p>
+    <button class="button hover:bg-purple-300 active:bg-orange-300">Find a pet</button>
+
+  </div >
+  <div class=""><img src="c1-assets/cat-big.png"  alt=""></div>
+ </div>
+
+</header>
+<main>
+          <!-- categories -->
+<div class=" mx-4 mt-14 lg:mx-36 lg:my-[140px] mb-14 ">
+  <h1 class="pb-8 text-4xl font-normal dark-2 adlam lg:pb-12 ">Browse By Categories</h1>
+<div class="  grid grid-cols-2 gap-[10px] lg:grid-cols-6 lg:gap-6">
+  <div class=" bg-[#F9DF8A] rounded-xl p-9 flex flex-col items-center justify-center text-center">
+    <div class="avatar">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/dog-cartoon.png" class="animate-bounce" />
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Dog</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+
+
+  <div class=" bg-[#F9DF8A] rounded-xl p-9 flex flex-col items-center justify-center text-center">
+    <div class="avatar ">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/fish-cartoon.png" class="animate-bounce"/>
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Fish</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+
+
+  <div class=" bg-[#F9DF8A] rounded-xl p-9 flex flex-col items-center justify-center text-center">
+    <div class="avatar">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/cat-cartoon.png" class="animate-bounce" />
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Cat</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+
+
+  <div class=" bg-[#F9DF8A] rounded-xl p-9 flex flex-col items-center justify-center text-center">
+    <div class="avatar">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/bird-cartoon.png" class="animate-bounce"/>
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Birds</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+
+
+  <div class=" bg-[#F9DF8A] rounded-xl p-9 flex flex-col items-center justify-center text-center">
+    <div class="avatar">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/mouse-cartoon.png" class="animate-bounce" />
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Small pet</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+
+
+  <div class=" bg-[#F9DF8A] rounded-xl py-20  flex flex-col items-center justify-center text-center">
+    <div class="avatar">
+      <div class="w-24 mb-3 bg-white rounded-full p-7">
+        <img src="c1-assets/rabbit-cartoon.png" class="animate-bounce" />
+      </div>
+    </div>
+    <div>
+      <h6 class="text-xl font-normal adlam dark-1">Rabit</h6>
+      <p class="text-base font-normal sora dark-1">3 items</p>
+    </div>
+  </div>
+</div>
+</div>
+<!-- SLIDER PART -->
+
+<div class="mx-4 my-8 lg:mx-36 lg:my-16">
+  <h1 class="pb-8 text-4xl font-normal dark-2 adlam lg:pb-12 ">Pet Parent's Corner: Tips, Toys & Care</h1>
+
+<div class="w-full carousel bg-gradient-to-r from-green-100 to-pink-500 ">
+    <!-- first-slide -->
+    <div id="slide1" class="carousel-item relative w-full lg:h[550px]">
+
+      <div class="flex flex-col items-center w-full p-5 lg:flex-row lg:p-28 lg:items-center lg:justify-center">
+<!-- text section -->
+<div class="flex-1 text-center lg:text-left">
+<h1 class="pb-4 mb-5 text-5xl font-bold text-black adlam lg:text-7xl">Pet Training Tips</h1>
+<p class="text-xl font-bold text-white opacity-90 mb-7">Discover simple tricks to turn your furry friend into a well-behaved companion. Start training with love and consistency.</p>
+<button class="py-4 text-3xl font-bold text-white bg-blue-950 px-9 rounded-2xl hover:bg-yellow-600">Learn More</button>
+</div>
+<!-- image -->
+<div class="flex-1 mx-auto shadow-2xl lg:w-full"> <img
+src="c1-assets/slide-1.png"
+width=""/></div>
+</div>
+
+<div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+<a href="#slide3" class="btn btn-circle">❮</a>
+<a href="#slide2" class="btn btn-circle">❯</a>
+</div>
+</div>
+    <!-- second -->
+
+
+<div id="slide2" class="carousel-item relative w-full lg:h[550px]">
+
+<div class="flex flex-col items-center w-full p-5 lg:flex-row lg:p-28 lg:items-center lg:justify-center">
+<!-- text section -->
+<div class="flex-1 text-center lg:text-left">
+<h1  class="pb-4 mb-5 text-5xl font-bold text-black adlam lg:text-7xl">Best Toys for Active Pets</h1>
+<p class="text-xl font-bold text-white opacity-90 mb-7">Keep your pets engaged and happy with handpicked toys that encourage play, exercise, and fun adventures.</p>
+<button class="py-4 text-3xl font-bold text-white bg-blue-950 px-9 rounded-2xl hover:bg-yellow-600">Learn More</button>
+</div>
+<!-- image -->
+<div class="flex-1 shadow-2xl lg:w-full mx-aut0"> <img
+src="c1-assets/slide-2.png"
+width=""/></div>
+</div>
+
+<div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+<a href="#slide1" class="btn btn-circle">❮</a>
+<a href="#slide3" class="btn btn-circle">❯</a>
+</div>
+</div>
+<!-- third slide -->
+<div id="slide3" class="carousel-item relative w-full lg:h[550px]">
+
+<div class="flex flex-col items-center w-full p-5 lg:flex-row lg:p-28 lg:items-center lg:justify-center">
+<!-- text section -->
+<div class="flex-1 text-center lg:text-left">
+<h1  class="pb-4 mb-5 text-5xl font-bold text-black adlam lg:text-7xl">Seasonal Pet Care Tips</h1>
+<p class="text-xl font-bold text-white opacity-90 mb-7">Protect your furry friends year-round with essential care tips for every season, from summer heat to winter chills.</p>
+<button class="py-4 text-3xl font-bold text-white bg-blue-950 px-9 rounded-2xl hover:bg-yellow-600">Learn More</button>
+</div>
+   <!-- image -->
+<div class="flex-1 shadow-2xl lg:w-full mx-aut0"> <img
+src="c1-assets/slide-3.png"
+width=""/></div>
+</div>
+
+<div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+<a href="#slide2" class="btn btn-circle">❮</a>
+<a href="#slide" class="btn btn-circle">❯</a>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+               <!-- PART end -->
+
+            <!-- trending part -->
+
+<div class="lg:bg lg:p-36 ">
+  <h1 class="pb-16 pl-4 text-4xl font-normal dark-2 adlam lg:pb-12 ">Trending Pet Products</h1>
+  <div class="px-4 mb-16 lg:grid lg:grid-cols-3 lg:gap-5 lg:items-center lg:justify-center">
+    <!-- big box -->
+    <div class="bg-yellow py-12 px-6 rounded-[10px] flex flex-col category ">
+    <div class=" h-[450px] lg:row-span-2 lg:h-[327px] lg:w-fit " >
+      <h1 class="text-4xl font-normal dark-2 adlam ">T-Shirt For Dogs</h1>
+      <p class="sora  w-11/12  font-normal text-xl text-gray-600 lg:w-[500px] mb-6">Discover a world of treats, toys, and <br> essentials handpicked for</p>
+      <button class="text-xl bg-white btn md:btn-md lg:btn-lg sora lg:mb-28"> Shop now</button>
+    </div>
+  </div>
+          <!-- grid items -->
+               
+  <div class="grid grid-cols-2 gap-3 pt-6 pb-14 lg:grid-cols-3 lg:gap-6 lg:col-span-2 ">
+
+               <!-- ITEM-1 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A] ">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/dog-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+
+
+                 <!-- ITEM-2 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/fish-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+
+
+                 <!-- ITEM-3 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/bird-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+
+
+                 <!-- ITEM-4 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/rabbit-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+
+
+                 <!-- ITEM-5 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/bird-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+
+                 <!-- ITEM-6 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/pet-couch.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+                 <!-- ITEM-7 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/fish-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+                 <!-- ITEM-8 -->
+    <div class="flex gap-4 items-center p-4 border-[0.62px] rounded-[6.23px] bg-white border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/pet-couch.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+                 <!-- ITEM-9 -->
+    <div class=" kk md:hidden lg:flex lg:gap-4 lg:items-center lg:p-4 lg:border-[0.62px] lg:rounded-[6.23px] lg:bg-white lg:border-[#1111111A]">
+      <div class="avatar">
+        <div class="bg-[#FFF9F4] rounded-[10px] ">
+          <img class="w-full p-2 lg:p-5"
+            src="c1-assets/rabbit-cartoon.png"
+            alt="" />
+        </div>
+      </div>
+      <div class="space-y-2">
+        <p> <i class="fa-solid fa-star text-[#FFC107]"> <span class="text-base font-normal sora dark-1">4.5</span></i></p>
+        <h4 class="text-xl font-medium sora dark-1">Pet Bed</h4>
+        <p class="text-base font-medium sora dark-1">$39.99</p>
+      </div>
+    </div>
+  </div>
+  
+  </div>
+                        <!-- LOW PRICE -->
+
+
+  <div class="">
+    <h1 class="pb-8 pl-4 text-4xl font-normal dark-2 adlam lg:pb-12 ">Everyday low Price</h1>
+                    <!-- FIRST -->
+    <div class="flex flex-col p-4 gap-7 lg:grid lg:grid-cols-5 ">
+    <div class=" flex-1 lg:flex lg:items-center lg:justify-center bg-gradient-to-r from-[#F7CCFB] to-[#AFD2FD]  rounded-xl lg:gap-[26px] col-span-3 ">
+      <div class="  pt-10 pl-8 lg:pl-[88px]  lg:flex-1 lg:pt-0 ">
+        <h6 class="mb-3 text-xl font-normal dark-1 sora kk">Under Price</h6>
+        <h4 class="text-xl font-normal dark-1 adlam lg:text-3xl lg:mb-2">Pet Grooming Mitt</h4>
+        <h6 class="mb-4 text-2xl font-normal text-white adlam kk">(Easy Hair Removal)</h6>
+        <h1 class="lg:dark-2 text-white mb-0 adlam text-5xl lg:text-[56px]  font-normal">$7.99</h1>
+      </div>
+      <div class="ml-40 -mt-14 lg:flex-1 lg:ml-0 lg:mb-0 lg:mt-0 lg:p-0">
+        <img src="c1-assets/cute-dog-mid.png" class="w-full h-full " alt="">
+      </div>
+    </div>
+                      <!-- SECOND -->
+    <div class="  flex-1 bg-gradient-to-r from-[#FFF9F4] to-[#F9DF8A] rounded-xl col-span-2">
+      <div class="pt-10 pl-8">
+        <h4 class="text-xl font-normal dark-1 adlam lg:text-3xl">T-Shirt for Dogs</h4>
+        <h1 class="text-[#FFDC26] adlam text-5xl lg:text-[56px]  font-normal">$7.99</h1>
+       
+      </div>
+      <div class="ml-40 -mt-14 " >
+        <img src="c1-assets/cute-pet-mid.png" class="w-full h-full lg:h-full lg:w-full" alt="">
+      </div>
+    </div>
+  </div>
+  </div>
+  
+</main>
+<footer class="flex flex-col  items-center lg:mt-[405px] mt-[500px]  bg-[#FFDC2680] relative ">
+  <!-- form section -->
+   <div class="absolute lg:-top-1/3 -top-1/2">
+    <div class="ml-4 mr-4 p-3 rounded-2xl flex flex-col gap-8 py-8 lg:flex lg:flex-row  items-center justify-center lg:gap-28 bg-[#FFF9F4]  lg:pl-36 lg:pr-36">
+      <div class=""><img src="c1-assets/cute-pet-mid.png" width="100%"  alt=""></div>
+      <div>
+        <div class="overflow-hidden text-center lg:text-left">
+          <h1 class="mb-5 text-4xl font-normal dark-2 adlam">Get awesome News!</h1>
+          <p class="mb-10 text-xl font-normal sora text-wrap dark-2">Exclusive training tips, ticks, product deals and more.</p>
+          <input type="email" placeholder="Enter email" class="mb-10 rounded-lg bg-[#FFFFFF] py-5 pl-[18px] w-11/12 lg:pr-72"><br>
+          <button class="button hover:bg-purple-300 active:bg-orange-300"> Subscribe</button>
+        </div>
+      </div>
+    </div> 
+   </div>
+ 
+
+
+  <!-- main footer -->
+  <div class="pb-14 pl-4 flex flex-col gap-9 pt-[336px] lg:pb-36 lg:w-full lg:flex lg:flex-row lg:items-center lg:justify-around">
+
+      <div class="">
+        <div class="flex flex-row items-center gap-2 pt-20 mb-4 md:flex lg:mb-8 lg:flex ">
+          <img src="c1-assets/logo-footer.png" alt="">
+          <h1 class="text-2xl font-normal sora dark-2 ">Browse<span class="text-[#FFDC26]">4</span>Pets</h1>
+        </div>
+        <p class="w-11/12 text-xl font-normal dark-2 opacity-70 sora kk">Discover a world of treats, toys, and <br> essentials handpicked for your furry friends</p>
+        <p class="w-11/12 text-xl font-normal dark-2 opacity-70 sora lg:hidden">Discover a world of treats, toys, and essentials handpicked for your furry friends</p>
+      </div>
+      <div class="">
+        <div class="flex flex-col space-y-8 text-xl font-normal dark-2 sora">
+          <h6>Find a pet</h6>
+          <h6>Breeds</h6>
+          <h6>Contact us</h6>
+        </div>
+      </div>
+      
+      <div class="">
+        <h6 class="text-sm font-normal dark-2 sora">Follow Us</h6>
+        <div class="space-x-4">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+      </div>
+  </div>
+</footer>
+</body>
+</html>
+
